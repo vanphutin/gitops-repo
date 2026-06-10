@@ -17,6 +17,6 @@ spec:
     spec:
       containers:
         - name: demo-app
-          image: nginx:1.25
+          image: vanphutin/demo-app:6081c63
           ports:
             - containerPort: 80
